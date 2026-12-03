@@ -1,0 +1,68 @@
+@import url("./valtozok.css");
+
+#fo-kontener {
+  margin: 1em auto;
+  width: 80%;
+
+  h1 {
+    text-align: center;
+    margin-bottom: 0.5em;
+
+    a {
+      color: black;
+      cursor: pointer;
+      text-decoration: none;
+    }
+  }
+
+  hr {
+    border: 1px solid #eee;
+  }
+
+  #urlap-kontener {
+    margin-top: 1em;
+  }
+}
+
+#valaszok-kontener {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+
+  .valasz-kontener {
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    margin-bottom: 1em;
+    padding: 1em;
+  }
+
+  label {
+    display: flex;
+    align-items: center;
+  }
+
+  button {
+    background-color: blue;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    padding: 0.5em;
+  }
+}
+
+#eredmeny-kontener {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  margin-top: 1em;
+
+  #jegy {
+    color: white;
+    background-color: green;
+    font-size: 2em;
+    font-weight: bold;
+    padding: 5px;
+  }
+}

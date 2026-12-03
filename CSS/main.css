@@ -13,8 +13,14 @@
     border: 1px solid #eee;
   }
 
-  #urlap-kontener {
+  ol {
     margin-top: 1em;
+    list-style-position: inside;
+
+    a {
+      cursor: pointer;
+      text-decoration: none;
+    }
   }
 }
 
