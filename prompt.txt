@@ -1,0 +1,2 @@
+Kérek egy tesztkérdést négy válasszal, amiből egy jó válasz a következő témában:
+Mire használjuk a process.env objektumot?
