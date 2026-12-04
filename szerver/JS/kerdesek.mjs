@@ -53,6 +53,50 @@ let kerdesek = [
     ],
     joValasz: "A környezeti változók elérésére és felhasználására.",
   },
+  {
+    kerdes:
+      "Mire használjuk az Express npm csomagot a Node.js alkalmazások fejlesztése során?",
+    valaszok: [
+      "Képek és videók szerkesztésére és tömörítésére.",
+      "JavaScript kódok böngészőben történő futtatására.",
+      "Adatbázisok létrehozására és táblák kezelésére.",
+      "Webszerverek és API-k egyszerű létrehozására és kezelésére.",
+    ],
+    joValasz: "Webszerverek és API-k egyszerű létrehozására és kezelésére.",
+  },
+  {
+    kerdes:
+      "Milyen utasítással importáljuk be az Express npm csomagot CommonJS modulrendszer használata esetén?",
+    valaszok: [
+      "include express from 'express';",
+      "const express = require('express');",
+      "import express from 'express';",
+      "const express = load('express');",
+    ],
+    joValasz: "const express = require(\'express\');",
+  },
+  {
+    kerdes:
+      "Milyen utasítással töltjük be a .env állományban meghatározott környezeti változókat a dotenv npm csomag beimportálása után?",
+    valaszok: [
+      "dotenv.start();",
+      "dotenv.run();",
+      "dotenv.config();",
+      "dotenv.load();",
+    ],
+    joValasz: "dotenv.config();",
+  },
+  {
+    kerdes:
+      "Milyen beállításokat adunk meg a package.json állomány scripts részében a Node.js alkalmazás fejlesztői és produkciós indításához?",
+    valaszok: [
+      '"dev": "nodemon server.js" és "start": "node server.js"',
+      '"development": "express server.js" és "production": "node server.js"',
+      '"dev": "node server.js" és "start": "nodemon server.js"',
+      '"dev": "npm server.js" és "start": "npm nodemon"',
+    ],
+    joValasz: '"dev": "npm server.js" és "start": "npm nodemon"',
+  },
 ];
 
 export default kerdesek;
