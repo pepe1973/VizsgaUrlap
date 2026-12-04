@@ -10,8 +10,11 @@ let osszes = kerdesek.length;
 function betolt(szamlalo) {
   let tartalom = ``;
   const joValaszJSON = JSON.stringify(kerdesek[szamlalo].joValasz)
-    .replace(/'/g, "&#39;")
-    .replace(/"/g, "&#34;");
+    .replaceAll("&", "&amp;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll("'", "&#39;");
 
   tartalom += `<h3>${osszes}/${szamlalo + 1}. ${kerdesek[szamlalo].kerdes}</h3>`;
   tartalom += '<div id="valaszok-kontener">';
@@ -37,6 +40,8 @@ function elkuld(szoveg, joValasz, i) {
   let valasz = "";
 
   Array.from(lehetosegek).forEach((elem) => {
+    console.log(elem);
+
     if (elem.checked) valasz = elem.value;
   });
   if (valasz === "") {
